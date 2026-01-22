@@ -50,7 +50,6 @@ Our team is equipped to manage contamination from:
 - Cooking oil  
 - Industrial lubricants  
 
----
 
 ## Why Choose London Trauma Cleaners?
 
